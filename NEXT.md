@@ -1,5 +1,11 @@
 # NEXT — justarobot.online (developer site, GitHub Pages)
 
+## 2026-12-03 — PDF to Audio card (STATUS: live on push)
+
+EN/DE/ES/IT: new card before CutSheetPro (web app, runs in the browser, free listening, Pro $49 once), `pdfaudio.png`
+(192 px, from the app's touch icon), SoftwareApplication in the JSON-LD graph, aside sentence. Links to
+https://pdfaudio.justarobot.online. Card text follows the app's own page and FEATURES.md (22 Nov).
+
 ## 2026-11-10 — Listing videos service (STATUS: live on push)
 
 Later 10 Nov (Bill): main sample = EU Compliance Kit (`videos/eucompliance.mp4` 720p from app-promos out/eucompliance-promo.mp4,
