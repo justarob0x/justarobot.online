@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200">
+  <rect width="1200" height="1200" rx="250" fill="#1d4ed8"/>
+  <g fill="none" stroke="#93c5fd" stroke-width="22">
+    <circle cx="600" cy="600" r="400"/>
+    <ellipse cx="600" cy="600" rx="170" ry="400"/>
+    <line x1="200" y1="600" x2="1000" y2="600"/>
+    <path d="M250,410 Q600,470 950,410"/>
+    <path d="M250,790 Q600,730 950,790"/>
+  </g>
+  <g transform="translate(600 620)">
+    <path d="M-185,-245 H90 L185,-150 V245 H-185 Z" fill="#ffffff"/>
+    <path d="M90,-245 V-150 H185 Z" fill="#bfdbfe"/>
+    <rect x="-125" y="-150" width="180" height="30" rx="15" fill="#93c5fd"/>
+    <rect x="-125" y="-80" width="250" height="30" rx="15" fill="#93c5fd"/>
+    <rect x="-125" y="-10" width="210" height="30" rx="15" fill="#93c5fd"/>
+    <circle cx="90" cy="150" r="88" fill="#16a34a"/>
+    <path d="M45,150 L78,185 L140,115" stroke="#ffffff" stroke-width="26" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
