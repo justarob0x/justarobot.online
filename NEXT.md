@@ -1,5 +1,12 @@
 # NEXT — justarobot.online (developer site, GitHub Pages)
 
+## 2026-12-19 — PriceUp and CarryOver cards, "coming soon" (STATUS: live on push)
+
+EN/DE/ES/IT: two Jobber app cards after Variable W&C (icons `priceup.svg`, `carryover.svg` from the apps' logo-square.svg),
+status "Coming soon", text says free while we launch and in review for Jobber's App Marketplace; aside sentence ends
+"and two Jobber apps are coming soon". No JSON-LD yet. After approval: marketplace link as Install, JSON-LD entries, price
+when Stripe billing is on (CarryOver founding price idea $12/mo).
+
 ## 2026-12-03 — PDF to Audio card (STATUS: live on push)
 
 EN/DE/ES/IT: new card before CutSheetPro (web app, runs in the browser, free listening, Pro $49 once), `pdfaudio.png`
