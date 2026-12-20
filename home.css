@@ -190,3 +190,31 @@ h1, h2, h3, p { margin: 0; }
 .chip:first-child .chip__t { position: static; width: auto; height: auto; overflow: visible; clip: auto; }
 .chip__t { font-size: 1.2rem; }
 .tm { max-width: 72rem; margin: 2rem auto 0; padding: 0 1.25rem; font-size: 0.78rem; color: var(--muted, #5b625f); }
+
+/* Screenshots: whole picture, centred next to the text, click to open the gallery (gallery.js). */
+.app > .shot { align-self: center; position: relative; }
+.shot__img { object-fit: contain; object-position: center; background: #FFFFFF; }
+.shot--zoom { cursor: zoom-in; transition: transform 160ms ease, box-shadow 160ms ease; }
+.shot--zoom:hover { transform: translateY(-2px); box-shadow: 0 16px 36px -14px rgba(23, 32, 28, 0.28); }
+.shot--zoom:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.shot__more { position: absolute; right: 0.6rem; bottom: 0.6rem; font: 0.72rem/1 var(--mono); letter-spacing: 0.04em;
+  padding: 0.35rem 0.55rem; border-radius: 999px; background: rgba(23, 32, 28, 0.78); color: #fff; pointer-events: none; }
+
+.lb { position: fixed; inset: 0; z-index: 100; background: rgba(14, 20, 17, 0.96); backdrop-filter: blur(6px); display: grid;
+  grid-template-columns: 4rem minmax(0, 1fr) 4rem; align-items: center; }
+.lb[hidden] { display: none; }
+html.lb-open { overflow: hidden; }
+.lb__fig { margin: 0; height: 100vh; height: 100dvh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.8rem; padding: 2.5rem 0; min-width: 0; }
+.lb__img { max-width: 100%; max-height: calc(100dvh - 7rem); object-fit: contain; border-radius: 8px; background: #fff; box-shadow: 0 20px 60px rgba(0,0,0,0.45); }
+.lb__cap { color: #E8ECEA; font-size: 0.95rem; display: flex; gap: 1rem; align-items: baseline; }
+.lb__count { font-family: var(--mono); font-size: 0.8rem; color: #A9B3AE; }
+.lb button { background: none; border: 0; color: #fff; cursor: pointer; font-family: inherit; }
+.lb .lb__nav { font-size: 3.5rem; width: 3.5rem; justify-self: center; line-height: 1; height: 5rem; border-radius: 12px; opacity: 0.8; }
+.lb__nav:hover, .lb__close:hover { opacity: 1; background: rgba(255, 255, 255, 0.08); }
+.lb .lb__close { position: absolute; top: 0.75rem; right: 1rem; font-size: 2.2rem; line-height: 1; width: 3rem; height: 3rem; border-radius: 50%; opacity: 0.85; }
+.lb--single .lb__nav { visibility: hidden; }
+@media (max-width: 640px) {
+  .lb { grid-template-columns: 0 minmax(0, 1fr) 0; }
+  .lb__nav { display: none; }
+  .lb__fig { padding: 3.5rem 0.5rem 1.5rem; }
+}

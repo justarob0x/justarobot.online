@@ -1,5 +1,14 @@
 # NEXT — justarobot.online (developer site, GitHub Pages)
 
+## 2026-12-20 — Screenshot gallery on the home page (STATUS: live on push)
+
+Each app's screenshot now shows the whole picture (contain, centred beside the text) and opens a full-screen carousel on
+click: the card shot first, then the app's store gallery from `shots/gallery/<app>/N.jpg` (1600 px JPEG, made from each repo's
+listing images on DarkStation, script `C:\Tools\galbuild.py`). Listing videos opens the 7 video thumbs. Arrows, ←/→, Esc,
+swipe; "N pictures" pill on the card. Code `gallery.js` (map of card id → folder and count) + end of `home.css`.
+PDF to Audio has no gallery (its only shots were dev screens with a test licence and a LAN address). Also fixed: Listing
+videos icon (EN) and PriceUp/CarryOver icons on DE/ES/IT (relative paths).
+
 ## 2026-12-19 — PriceUp and CarryOver cards, "coming soon" (STATUS: live on push)
 
 EN/DE/ES/IT: two Jobber app cards after Variable W&C (icons `priceup.svg`, `carryover.svg` from the apps' logo-square.svg),
