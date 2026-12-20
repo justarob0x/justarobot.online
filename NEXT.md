@@ -1,5 +1,13 @@
 # NEXT — justarobot.online (developer site, GitHub Pages)
 
+## 2026-12-20 — PlanTally card, "coming soon" (STATUS: live on push)
+
+EN/DE/ES/IT: third Jobber app card after CarryOver (icon `plantally.svg` from jobber-service-plans server/public/logo-square.svg,
+card shot `shots/shot-plantally.jpg` = listing g1, gallery g2/g4/g5 in `shots/gallery/plantally/`). Text from the app's own
+landing page; submitted to Jobber 20 Dec, in review, free in early access (price about $19/month later). Aside sentences now
+say three Jobber apps (DE/ES/IT); EN "Other" chip 7 with "PlanTally (soon)". Not in the hero icon grid (4×3, 12 tiles).
+After approval: Install link + JSON-LD, as for PriceUp and CarryOver.
+
 ## 2026-12-20 — Screenshot gallery on the home page (STATUS: live on push)
 
 Each app's screenshot now shows the whole picture (contain, centred beside the text) and opens a full-screen carousel on

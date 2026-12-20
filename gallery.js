@@ -6,7 +6,7 @@
     "lucid-verpackungsgesetz-report": ["lucid", 6], "eu-compliance-kit": ["eukit", 5],
     "cutsheetpro": ["cutsheet", 6], "variable-w-c": ["weight", 6], "buchungsstapel": ["buchungsstapel", 2],
     "e-rechnung": ["erechnung", 4], "buchungsstapel-order-export": ["woo", 1],
-    "kuendigungsbutton-for-stripe": ["kuendigungsbutton", 3], "priceup": ["priceup", 4], "carryover": ["carryover", 5]
+    "kuendigungsbutton-for-stripe": ["kuendigungsbutton", 3], "priceup": ["priceup", 4], "carryover": ["carryover", 5], "plantally": ["plantally", 3]
   };
   var VIDEOS = [["cutsheetpro", "CutSheetPro"], ["weight", "Variable W&C"], ["datev", "Export für DATEV"], ["bmd", "BMD-Export"],
     ["lucid", "LUCID Report"], ["buchungsstapel", "Buchungsstapel"], ["erechnung", "E-Rechnung"]];
