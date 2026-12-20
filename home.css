@@ -1,0 +1,192 @@
+/* Mock-up of the justarobot.online home page. Same palette and type as site.css. */
+@font-face { font-family: "IBM Plex Sans"; font-style: normal; font-weight: 400 600; font-display: swap; src: url("/fonts/ibm-plex-sans-normal.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Mono"; font-style: normal; font-weight: 400; font-display: swap; src: url("/fonts/ibm-plex-mono-normal-400.woff2") format("woff2"); }
+
+:root {
+  --canvas: #F3F4F2; --surface: #FFFFFF;
+  --ink: #17201C; --ink-mid: #3C4842; --ink-soft: #5A6660;
+  --accent: #0F5C48; --accent-hover: #0B4A3A; --accent-tint: #E3EDE9;
+  --hair: rgba(23, 32, 28, 0.12); --hair-strong: rgba(23, 32, 28, 0.24);
+  --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+  --gutter: clamp(1.25rem, 5vw, 4rem);
+  --radius: 14px;
+}
+* { box-sizing: border-box; }
+html { background: var(--canvas); scroll-behavior: smooth; }
+body { margin: 0; background: var(--canvas); color: var(--ink); font: 400 clamp(1rem, 0.96rem + 0.22vw, 1.0625rem)/1.6 var(--sans); -webkit-font-smoothing: antialiased; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 0.14em; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+h1, h2, h3, p { margin: 0; }
+.wrap { max-width: 68rem; margin-inline: auto; padding-inline: var(--gutter); }
+
+.mockbar { background: #FFF4D6; color: #6B4E00; font: 0.75rem/1.4 var(--mono); text-align: center; padding: 0.4rem 1rem; letter-spacing: 0.04em; }
+
+/* Header: short brand, a visible language switch, support. Never wraps. */
+.top { position: sticky; top: 0; z-index: 5; background: rgba(243, 244, 242, 0.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--hair); }
+.top__in { display: flex; align-items: center; gap: 1rem; height: 3.5rem; }
+.logo { font: 600 1.15rem/1 var(--sans); letter-spacing: -0.02em; color: var(--ink); text-decoration: none; margin-right: auto; white-space: nowrap; }
+.lang { display: flex; padding: 3px; gap: 2px; background: var(--surface); border: 1px solid var(--hair-strong); border-radius: 999px; }
+.lang a { font-size: 0.85rem; padding: 0.3rem 0.8rem; border-radius: 999px; color: var(--ink-mid); text-decoration: none; white-space: nowrap; }
+.lang a:hover { background: var(--accent-tint); color: var(--accent); }
+.lang a.on { background: var(--accent); color: #fff; font-weight: 600; }
+.lang .code { display: none; }
+.top__support { font-size: 0.9rem; color: var(--ink-mid); text-decoration: none; }
+.top__support:hover { color: var(--accent); }
+
+/* Hero: one column, one call to action. */
+.hero { padding-block: clamp(3rem, 9vh, 6rem) 2.5rem; max-width: 46rem; }
+.hero h1 { font-size: clamp(2.3rem, 1.4rem + 4vw, 4.6rem); font-weight: 600; line-height: 1.03; letter-spacing: -0.03em; text-wrap: balance; }
+.hero .lede { margin-top: 1.25rem; font-size: clamp(1.15rem, 1.05rem + 0.5vw, 1.4rem); line-height: 1.45; color: var(--ink-mid); max-width: 34ch; text-wrap: pretty; }
+.cta { display: inline-flex; align-items: center; gap: 0.5rem; margin-top: 2rem; padding: 0.85rem 1.5rem; border-radius: 999px; background: var(--accent); color: #fff; font-weight: 600; text-decoration: none; box-shadow: 0 1px 2px rgba(15, 92, 72, 0.25); }
+.cta:hover { background: var(--accent-hover); }
+
+/* Platform chips: the old dense paragraph, as four cards. */
+.chips { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.75rem; }
+.chip { display: flex; flex-direction: column; gap: 0.4rem; padding: 1rem 1.1rem; background: var(--surface); border: 1px solid var(--hair); border-radius: var(--radius); text-decoration: none; color: var(--ink); transition: border-color 140ms, transform 140ms; }
+.chip:hover { border-color: var(--accent); transform: translateY(-1px); }
+.chip__head { display: flex; align-items: center; gap: 0.4rem; font-weight: 600; }
+.chip__n { margin-left: auto; font: 0.75rem/1 var(--mono); color: var(--accent); background: var(--accent-tint); border-radius: 999px; padding: 0.25rem 0.5rem; }
+.chip__apps { font-size: 0.85rem; line-height: 1.45; color: var(--ink-soft); }
+.note { margin-top: 0.9rem; font-size: 0.9rem; color: var(--ink-soft); }
+
+/* Brand glyphs */
+.g { display: inline-block; width: 14px; height: 14px; color: #5E8E3E; vertical-align: -2px; flex: none; }
+.chip .g { color: #5E8E3E; }
+.g--wix { width: 36px; height: 14px; color: #0C6EFC; }
+.g--woo { width: 76px; height: 15px; color: #96588A; }
+
+/* Sections and app rows */
+.sec { margin-top: 4rem; }
+.sec__h { font: 0.78rem/1 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); padding-bottom: 0.9rem; border-bottom: 1px solid var(--hair-strong); }
+.apps { list-style: none; margin: 0; padding: 0; }
+.app { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 22rem); gap: 1.5rem 3rem; align-items: start; padding: 2rem 0; border-bottom: 1px solid var(--hair); scroll-margin-top: 4.5rem; }
+.app--noshot { grid-template-columns: minmax(0, 1fr); }
+.app__main { display: grid; grid-template-columns: 3.25rem minmax(0, 1fr); gap: 1.25rem; }
+.app__icon { width: 3.25rem; height: 3.25rem; border-radius: 12px; border: 1px solid var(--hair-strong); background: var(--surface); }
+.app h3 { font-size: 1.3rem; font-weight: 600; letter-spacing: -0.015em; line-height: 1.25; }
+.app h3 a { color: var(--ink); text-decoration: none; }
+.app h3 a:hover { color: var(--accent); }
+.tags { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.5rem; }
+.tag { display: inline-flex; align-items: center; gap: 0.3rem; font-size: 0.78rem; line-height: 1; padding: 0.3rem 0.55rem; border-radius: 6px; background: var(--surface); border: 1px solid var(--hair); color: var(--ink-mid); }
+.tag--soon { background: #FFF4D6; border-color: #F0DCA0; color: #6B4E00; }
+.sum { margin-top: 0.75rem; color: var(--ink); max-width: 56ch; text-wrap: pretty; }
+
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1rem; margin-top: 1.1rem; }
+.btn { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.6rem 1.1rem; border-radius: 999px; background: var(--accent); color: #fff; font-weight: 600; font-size: 0.95rem; text-decoration: none; box-shadow: 0 1px 2px rgba(15, 92, 72, 0.25); }
+.btn:hover { background: var(--accent-hover); }
+.btn .g { color: #fff; }
+.more-link { font-size: 0.92rem; font-weight: 500; text-decoration: none; }
+.more-link:hover { text-decoration: underline; }
+
+.more { margin-top: 0.9rem; }
+.more summary { cursor: pointer; font-size: 0.9rem; color: var(--ink-mid); list-style: none; display: inline-flex; align-items: center; gap: 0.35rem; }
+.more summary::-webkit-details-marker { display: none; }
+.more summary::before { content: "+"; display: inline-grid; place-items: center; width: 1.15rem; height: 1.15rem; border: 1px solid var(--hair-strong); border-radius: 50%; font: 0.8rem/1 var(--mono); }
+.more[open] summary::before { content: "–"; }
+.more p { margin-top: 0.75rem; color: var(--ink-mid); max-width: 62ch; font-size: 0.95rem; }
+.facts { display: grid; gap: 0.2rem; margin-top: 0.75rem; font: 0.8rem/1.6 var(--mono); color: var(--ink-mid); }
+.facts .k { display: inline-block; min-width: 6.5em; color: var(--ink-soft); font-size: 0.7rem; letter-spacing: 0.05em; text-transform: uppercase; }
+.facts .brand { display: inline-block; width: 13px; height: 13px; vertical-align: -1.5px; margin-right: 0.3em; }
+.facts .brand--wix { width: 34px; } .facts .brand--woo { width: 70px; } .facts .brand--ebay { width: 30px; }
+
+/* Screenshot slot: one product screenshot per app. */
+.shot { margin: 0; border-radius: var(--radius); overflow: hidden; background: var(--surface); border: 1px solid var(--hair); box-shadow: 0 10px 30px -12px rgba(23, 32, 28, 0.18); }
+.shot__bar { display: flex; gap: 5px; padding: 8px 10px; border-bottom: 1px solid var(--hair); background: #FAFBFA; }
+.shot__bar i { width: 8px; height: 8px; border-radius: 50%; background: var(--hair-strong); }
+.shot__body { aspect-ratio: 16 / 10; display: grid; place-content: center; text-align: center; gap: 0.25rem; padding: 1rem;
+  background: repeating-linear-gradient(135deg, #F7F8F6 0 12px, #F1F3F0 12px 24px); }
+.shot__body span { font: 0.72rem/1 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); }
+.shot__body small { font-size: 0.85rem; color: var(--ink-mid); }
+
+/* Support and footer (copied from the live page) */
+.support { padding-block: 4rem 0; display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 1rem 4rem; }
+.support h3 { font: 0.75rem/1 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); font-weight: 400; margin-bottom: 0.6rem; }
+.support p { color: var(--ink-mid); max-width: 62ch; }
+.plate { margin-top: 4rem; padding-block: 1.5rem 3rem; border-top: 1px solid var(--hair-strong); display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; font-size: 0.9rem; color: var(--ink-soft); }
+.plate a { color: var(--ink-soft); text-decoration: none; }
+.plate a:hover { color: var(--accent); }
+
+@media (max-width: 900px) {
+  .chips { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .app { grid-template-columns: minmax(0, 1fr); }
+  .lang .full { display: none; } .lang .code { display: inline; }
+}
+@media (max-width: 560px) {
+  .top__support { display: none; }
+  .lang a { padding: 0.3rem 0.6rem; font-size: 0.8rem; }
+  .hero { padding-block: 2.5rem 2rem; }
+  .cta { width: 100%; justify-content: center; }
+  .chips { grid-template-columns: minmax(0, 1fr); }
+  /* Icon above the text instead of squeezing the text beside it. */
+  .app__main { grid-template-columns: minmax(0, 1fr); gap: 0.9rem; }
+  .app__icon { width: 3rem; height: 3rem; }
+  .btn { flex: 1 1 100%; justify-content: center; }
+  .support { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .chip { transition: none; } }
+.facts .brand { color: #5E8E3E; } .facts .brand--wix { color: #0C6EFC; } .facts .brand--woo { color: #96588A; }
+.facts .brand--shopware { color: #189EFF; } .facts .brand--etsy { color: #F16521; } .facts .brand--kaufland { color: #E10915; } .facts .brand--ebay { color: #E53238; }
+.chip .g--wix { color: #0C6EFC; }
+
+/* Round 2 ---------------------------------------------------------------- */
+/* Hero: text left, a calm icon composition right (desktop); one row of icons on mobile. */
+.hero { max-width: none; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 3rem; align-items: center; }
+.hero__art { background: var(--surface); border: 1px solid var(--hair); border-radius: 22px; padding: 1.75rem; box-shadow: 0 24px 48px -28px rgba(23, 32, 28, 0.28); }
+.art__grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.1rem 0.75rem; }
+.art__tile { display: flex; flex-direction: column; align-items: center; gap: 0.45rem; text-align: center; }
+.art__tile img { width: 56px; height: 56px; border-radius: 14px; border: 1px solid var(--hair); background: var(--surface); }
+.art__tile small { font-size: 0.72rem; line-height: 1.25; color: var(--ink-soft); }
+.art__plats { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem; margin-top: 1.4rem; padding-top: 1.2rem; border-top: 1px solid var(--hair); }
+.art__plats span { display: inline-flex; align-items: center; gap: 0.3rem; font-size: 0.75rem; color: var(--ink-mid); padding: 0.3rem 0.6rem; border: 1px solid var(--hair); border-radius: 999px; background: var(--canvas); }
+
+/* Bigger platform names on the hero cards. */
+.chip__head { font-size: 1.2rem; }
+.chip .g { width: 20px; height: 20px; vertical-align: -3px; }
+.chip .g--wix { width: 52px; height: 20px; }
+
+/* Price / status line under the summary (verbatim from the app text). */
+.price { margin-top: 0.5rem; font-size: 0.88rem; color: var(--ink-mid); max-width: 60ch; padding-left: 0.75rem; border-left: 2px solid var(--accent-tint); }
+
+/* Real screenshots */
+.shot__img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top left; }
+
+@media (max-width: 900px) {
+  .hero { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+  .art__grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .hero__art { padding: 1rem; border-radius: 16px; }
+  .art__grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.8rem 0.4rem; }
+  .art__tile img { width: 44px; height: 44px; border-radius: 11px; }
+  .art__tile small { display: none; }
+  .art__plats { margin-top: 0.9rem; padding-top: 0.9rem; }
+}
+.shot--real { background: #F1F1F1; }
+@media (max-width: 560px) { .hero__art { display: none; } }
+
+/* Round 3 ---------------------------------------------------------------- */
+/* Hero cards: every platform gets the same 26px mark and the same label size. */
+.chip__head { gap: 0.55rem; font-size: 1.15rem; }
+.mark { display: inline-grid; place-items: center; height: 26px; min-width: 26px; }
+.m { height: 26px; width: 26px; display: block; }
+.m--shopify { color: #5E8E3E; }
+.m--wix { width: 54px; height: 21px; color: #0C6EFC; }
+.m--own { color: var(--accent); }
+.chip__t { font-weight: 600; }
+.chip .g, .chip .g--wix { width: auto; height: auto; }
+/* Wix is a wordmark: the logo already says the name, so its text label is for screen readers only. */
+.chip:first-child .chip__t { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+/* Badge row under the icon grid: one height for every platform. */
+.art__plats { gap: 0.45rem; }
+.art__plats .pl { display: inline-flex; align-items: center; gap: 0.35rem; height: 30px; padding: 0 0.7rem; font-size: 0.8rem; font-weight: 500; color: var(--ink); border: 1px solid var(--hair); border-radius: 999px; background: var(--canvas); }
+.pl__m { height: 16px; width: 16px; display: block; }
+.pl__m--shopify { color: #5E8E3E; }
+.pl__m--wix { width: 41px; color: #0C6EFC; }
+.pl__m--woo { width: 80px; color: #96588A; }
+
+/* Round 4: brand rules. Platform names are plain text, one style everywhere. */
+.chip:first-child .chip__t { position: static; width: auto; height: auto; overflow: visible; clip: auto; }
+.chip__t { font-size: 1.2rem; }
+.tm { max-width: 72rem; margin: 2rem auto 0; padding: 0 1.25rem; font-size: 0.78rem; color: var(--muted, #5b625f); }
