@@ -36,7 +36,7 @@ h1, h2, h3, p { margin: 0; }
 
 /* Hero: one column, one call to action. */
 .hero { padding-block: clamp(3rem, 9vh, 6rem) 2.5rem; max-width: 46rem; }
-.hero h1 { font-size: clamp(2.3rem, 1.4rem + 4vw, 4.6rem); font-weight: 600; line-height: 1.03; letter-spacing: -0.03em; text-wrap: balance; }
+.hero h1 { font-size: clamp(2.3rem, 1.4rem + 4vw, 4.6rem); font-weight: 600; line-height: 1.03; letter-spacing: -0.03em; text-wrap: balance; overflow-wrap: break-word; hyphens: manual; }
 .hero .lede { margin-top: 1.25rem; font-size: clamp(1.15rem, 1.05rem + 0.5vw, 1.4rem); line-height: 1.45; color: var(--ink-mid); max-width: 34ch; text-wrap: pretty; }
 .cta { display: inline-flex; align-items: center; gap: 0.5rem; margin-top: 2rem; padding: 0.85rem 1.5rem; border-radius: 999px; background: var(--accent); color: #fff; font-weight: 600; text-decoration: none; box-shadow: 0 1px 2px rgba(15, 92, 72, 0.25); }
 .cta:hover { background: var(--accent-hover); }

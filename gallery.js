@@ -12,20 +12,29 @@
   var VIDEOS = [["AwqxXYEMQfY", "CutSheetPro"], ["9mHfcobgUvo", "Variable W&C"], ["sF0olbbhd58", "Export für DATEV"], ["MVgzaT7ezV4", "BMD-Export"],
     ["NbtlJ_2LeM8", "LUCID Report"], ["uDrlO5F5xFI", "Buchungsstapel"], ["wE1pBTlVbDk", "E-Rechnung"]];
 
+  // UI words in the page's language (html lang): en, de, es, it.
+  var L = {
+    en: { pics: "pictures", vids: "videos", pic: "picture", video: "listing video", close: "Close", prev: "Previous picture", next: "Next picture", shots: "Screenshots", play: "Play the listing videos", enlarge: "Enlarge screenshots" },
+    de: { pics: "Bilder", vids: "Videos", pic: "Bild", video: "Listing-Video", close: "Schließen", prev: "Vorheriges Bild", next: "Nächstes Bild", shots: "Screenshots", play: "Listing-Videos abspielen", enlarge: "Screenshots vergrößern" },
+    es: { pics: "imágenes", vids: "vídeos", pic: "imagen", video: "vídeo del listado", close: "Cerrar", prev: "Imagen anterior", next: "Imagen siguiente", shots: "Capturas", play: "Reproducir los vídeos", enlarge: "Ampliar capturas" },
+    it: { pics: "immagini", vids: "video", pic: "immagine", video: "video della scheda", close: "Chiudi", prev: "Immagine precedente", next: "Immagine successiva", shots: "Screenshot", play: "Riproduci i video", enlarge: "Ingrandisci gli screenshot" }
+  };
+  var T = L[(document.documentElement.lang || "en").slice(0, 2)] || L.en;
+
   function slidesFor(li) {
     var img = li.querySelector(".shot__img");
     var name = (li.querySelector("h3") || {}).textContent || "";
     var full = img.getAttribute("data-full");   // sharp full-size version of the card picture, if the card shows a crop
     if (li.id === "listing-videos") {
-      var v = [{ file: "/videos/eucompliance.mp4", poster: "/videos/eucompliance-poster.jpg", alt: "EU Compliance Kit listing video" }];
-      VIDEOS.forEach(function (y) { v.push({ yt: y[0], alt: y[1] + " listing video" }); });
+      var v = [{ file: "/videos/eucompliance.mp4", poster: "/videos/eucompliance-poster.jpg", alt: "EU Compliance Kit " + T.video }];
+      VIDEOS.forEach(function (y) { v.push({ yt: y[0], alt: y[1] + " " + T.video }); });
       return { name: name.trim(), slides: v, videos: true };
     }
     var s = [{ src: full || img.currentSrc || img.src, alt: img.alt }];
     var g = G[li.id];
     if (g) for (var i = 1; i <= g[1]; i++) {
       var u = "/shots/gallery/" + g[0] + "/" + i + ".jpg";
-      if (u !== full) s.push({ src: u, alt: name + ": picture " + (s.length + 1) });
+      if (u !== full) s.push({ src: u, alt: name + ": " + T.pic + " " + (s.length + 1) });
     }
     return { name: name.trim(), slides: s };
   }
@@ -34,11 +43,11 @@
   function build() {
     box = document.createElement("div");
     box.className = "lb"; box.hidden = true;
-    box.setAttribute("role", "dialog"); box.setAttribute("aria-modal", "true"); box.setAttribute("aria-label", "Screenshots");
-    box.innerHTML = '<button class="lb__close" aria-label="Close">×</button>' +
-      '<button class="lb__nav lb__prev" aria-label="Previous picture">‹</button>' +
+    box.setAttribute("role", "dialog"); box.setAttribute("aria-modal", "true"); box.setAttribute("aria-label", T.shots);
+    box.innerHTML = '<button class="lb__close" aria-label="' + T.close + '">×</button>' +
+      '<button class="lb__nav lb__prev" aria-label="' + T.prev + '">‹</button>' +
       '<figure class="lb__fig"><img class="lb__img" alt=""><div class="lb__vid" hidden></div><figcaption class="lb__cap"><b></b><span class="lb__count"></span></figcaption></figure>' +
-      '<button class="lb__nav lb__next" aria-label="Next picture">›</button>';
+      '<button class="lb__nav lb__next" aria-label="' + T.next + '">›</button>';
     document.body.appendChild(box);
     imgEl = box.querySelector(".lb__img"); vidEl = box.querySelector(".lb__vid"); capEl = box.querySelector(".lb__cap b"); countEl = box.querySelector(".lb__count");
     box.querySelector(".lb__close").onclick = close;
@@ -86,10 +95,10 @@
 
   document.querySelectorAll(".app .shot").forEach(function (fig) {
     var li = fig.closest(".app"); if (!li || !fig.querySelector(".shot__img")) return;
-    var sf = slidesFor(li), n = sf.slides.length, unit = sf.videos ? " videos" : " pictures";
+    var sf = slidesFor(li), n = sf.slides.length, unit = " " + (sf.videos ? T.vids : T.pics);
     fig.classList.add("shot--zoom");
     fig.tabIndex = 0; fig.setAttribute("role", "button");
-    fig.setAttribute("aria-label", (sf.videos ? "Play the listing videos" : "Enlarge screenshots") + (n > 1 ? " (" + n + unit + ")" : ""));
+    fig.setAttribute("aria-label", (sf.videos ? T.play : T.enlarge) + (n > 1 ? " (" + n + unit + ")" : ""));
     if (n > 1) { var b = document.createElement("span"); b.className = "shot__more"; b.textContent = (sf.videos ? "▶ " : "") + n + unit; fig.appendChild(b); }
     fig.addEventListener("click", function () { open(li); });
     fig.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(li); } });
