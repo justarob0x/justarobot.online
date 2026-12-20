@@ -14,9 +14,13 @@
   function slidesFor(li) {
     var img = li.querySelector(".shot__img");
     var name = (li.querySelector("h3") || {}).textContent || "";
-    var s = [{ src: img.currentSrc || img.src, alt: img.alt }];
+    var full = img.getAttribute("data-full");   // sharp full-size version of the card picture, if the card shows a crop
+    var s = [{ src: full || img.currentSrc || img.src, alt: img.alt }];
     var g = G[li.id];
-    if (g) for (var i = 1; i <= g[1]; i++) s.push({ src: "/shots/gallery/" + g[0] + "/" + i + ".jpg", alt: name + ": picture " + (i + 1) });
+    if (g) for (var i = 1; i <= g[1]; i++) {
+      var u = "/shots/gallery/" + g[0] + "/" + i + ".jpg";
+      if (u !== full) s.push({ src: u, alt: name + ": picture " + (s.length + 1) });
+    }
     if (li.id === "listing-videos") VIDEOS.forEach(function (v) { s.push({ src: "/videos/thumbs/" + v[0] + ".jpg", alt: v[1] + " listing video" }); });
     return { name: name.trim(), slides: s };
   }
