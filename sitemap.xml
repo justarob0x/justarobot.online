@@ -1,11 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://justarobot.online/</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://justarobot.online/de/</loc><lastmod>2026-12-18</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://justarobot.online/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://justarobot.online/de/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://justarobot.online/es/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://justarobot.online/it/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://justarobot.online/impressum</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://justarobot.online/kontakt/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://justarobot.online/videos/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://justarobot.online/partners/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://justarobot.online/eu-compliance-kit/</loc><lastmod>2026-12-21</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://justarobot.online/eu-compliance-kit/"/><xhtml:link rel="alternate" hreflang="de" href="https://justarobot.online/de/eu-compliance-kit/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://justarobot.online/eu-compliance-kit/"/></url>
+  <url><loc>https://justarobot.online/de/eu-compliance-kit/</loc><lastmod>2026-12-21</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://justarobot.online/eu-compliance-kit/"/><xhtml:link rel="alternate" hreflang="de" href="https://justarobot.online/de/eu-compliance-kit/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://justarobot.online/eu-compliance-kit/"/></url>
+  <url><loc>https://justarobot.online/datev-export/</loc><lastmod>2026-12-21</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://justarobot.online/datev-export/"/><xhtml:link rel="alternate" hreflang="de" href="https://justarobot.online/de/datev-export/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://justarobot.online/datev-export/"/></url>
+  <url><loc>https://justarobot.online/de/datev-export/</loc><lastmod>2026-12-21</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://justarobot.online/datev-export/"/><xhtml:link rel="alternate" hreflang="de" href="https://justarobot.online/de/datev-export/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://justarobot.online/datev-export/"/></url>
 </urlset>
