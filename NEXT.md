@@ -1,5 +1,24 @@
 # NEXT — justarobot.online (developer site, GitHub Pages)
 
+## 2026-12-23 — Homepage redesign: the tool wall (STATUS: committed, live on push)
+
+Bill approved Direction C from the 23 Dec design audit (vault `intel/site-design-audit-2026-12-23.md`; mock-up in
+`D:\Projects\justarobot.online-mockups\c-toolwall`). EN/DE/ES/IT homepages now open with a 3D pegboard of the 16 tools
+(three.js r170, self-hosted in `vendor/three.r170.global.min.js`, MIT header kept; no CDN), platform filter buttons, and a
+detail panel (screenshot, in → out line, the card's own text, price and buttons). Below it the same sections and app cards
+as before, every card text, price, link, "Learn more" and fact row word for word, each card with one new in → out line.
+- New files: `wall.css` (homepages only; datev-export/ and eu-compliance-kit/ keep `home.css`), `wall.js` (reads the page:
+  `li.app[data-filter][data-shot]`), `vendor/`. Head (meta, hreflang, canonical, OG, JSON-LD, Cloudflare Web Analytics beacon)
+  unchanged except the stylesheet link.
+- Removed from the homepages: hero icon grid, the four platform chips, the per-card screenshot figures (the comparison
+  matrix cards) and `gallery.js` (file kept in the repo, unused). Panel picture = `shots/gallery/<app>/1.jpg`
+  (PDF to Audio and Listing videos: their shot-*.jpg).
+- New wording to review: the in → out lines, filter labels and the wall hint, translated for DE (Sie), ES (usted), IT (tu).
+- Without WebGL or JS: the wall and filters are hidden, the list works as before.
+- Generator: run `transform.py` on the old pages (in the session scratchpad; not in the repo). Edit the HTML directly from now on.
+- Checked locally (python -m http.server, control Chrome, 1440 and 390 wide, all four languages): no 404s and no page errors;
+  only the analytics beacon failed (DNS blocked in that Chrome) plus extension warnings. Every local src/href exists in the repo.
+
 ## 2026-12-20 — PlanTally card, "coming soon" (STATUS: live on push)
 
 EN/DE/ES/IT: third Jobber app card after CarryOver (icon `plantally.svg` from jobber-service-plans server/public/logo-square.svg,

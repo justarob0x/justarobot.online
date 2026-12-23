@@ -46,7 +46,7 @@
 {"@type":"Service","@id":"https://justarobot.online/videos/#service","name":"App listing videos","url":"https://justarobot.online/videos/","serviceType":"Promo video production for Shopify and Wix apps","description":"A 30 to 45 second motion video for a Shopify or Wix app listing, built from the app's real screens, reviewed on a private page.","provider":{"@id":"https://justarobot.online/#org"},"areaServed":"Worldwide","offers":{"@type":"Offer","price":"199","priceCurrency":"USD","description":"Pilot price, $249 after the pilot. Two rounds of changes included, extra rounds $20 each."}}
 ]}</script>
 <link rel="preload" href="fonts/ibm-plex-sans-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/home.css">
+<link rel="stylesheet" href="/wall.css">
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "f2b1d695183146ddbb72b2a0824e38e5"}'></script>
 </head>
 <body>
@@ -66,38 +66,29 @@
 <div class="wrap">
   <main>
     <section class="hero">
-      <div class="hero__text">
+      <div class="hero__copy">
       <h1>Each tool does one back‑office job properly.</h1>
       <p class="lede">Small, focused apps for commerce compliance and bookkeeping. Nothing else bolted on.</p>
-      <a class="cta" href="#shops">Browse the apps <span aria-hidden="true">↓</span></a>
+      <div class="filters" role="group" aria-label="Show tools for"><button type="button" data-f="all" aria-pressed="true">All tools</button><button type="button" data-f="Shopify" aria-pressed="false">Shopify</button><button type="button" data-f="Wix" aria-pressed="false">Wix</button><button type="button" data-f="advisors" aria-pressed="false">Tax advisors</button><button type="button" data-f="Jobber" aria-pressed="false">Jobber</button><button type="button" data-f="other" aria-pressed="false">Other</button></div>
+      <p class="hint">Point at a tool to lift it, click to take it off the wall. Every tool is also listed below.</p>
       </div>
-      <div class="hero__art" aria-hidden="true">
-        <div class="art__grid"><span class="art__tile"><img src="datev.png" alt="" width="56" height="56"><small>Export für DATEV</small></span><span class="art__tile"><img src="bmd.png" alt="" width="56" height="56"><small>BMD-Export</small></span><span class="art__tile"><img src="oss.svg" alt="" width="56" height="56"><small>OSS-Meldung</small></span><span class="art__tile"><img src="lucid.png" alt="" width="56" height="56"><small>LUCID Report</small></span><span class="art__tile"><img src="eucompliance.png" alt="" width="56" height="56"><small>EU Compliance Kit</small></span><span class="art__tile"><img src="buchungsstapel.png" alt="" width="56" height="56"><small>Buchungsstapel</small></span><span class="art__tile"><img src="erechnung.png" alt="" width="56" height="56"><small>E-Rechnung</small></span><span class="art__tile"><img src="kuendigungsbutton.png" alt="" width="56" height="56"><small>Kündigungsbutton</small></span><span class="art__tile"><img src="pdfaudio.png" alt="" width="56" height="56"><small>PDF to Audio</small></span><span class="art__tile"><img src="cutsheet.png" alt="" width="56" height="56"><small>CutSheetPro</small></span><span class="art__tile"><img src="priceup.svg" alt="" width="56" height="56"><small>PriceUp</small></span><span class="art__tile"><img src="carryover.svg" alt="" width="56" height="56"><small>CarryOver</small></span></div>
-        <div class="art__plats"><span class="pl pl--text">Shopify</span><span class="pl pl--text">Wix</span><span class="pl pl--text">WooCommerce</span><span class="pl pl--text">Stripe</span><span class="pl pl--text">Jobber</span><span class="pl pl--text">Google Sheets™</span></div>
+      <div class="wall" data-close="Close">
+        <div class="wall__gl" id="wall-gl"></div>
+        <div class="panel" id="panel" aria-live="polite"></div>
       </div>
     </section>
-
-    <nav class="chips" aria-label="Apps by platform"><a class="chip" href="#shops">
-        <span class="chip__head"><span class="chip__t">Wix</span><span class="chip__n">3</span></span>
-        <span class="chip__apps">Export für DATEV · OSS‑Meldung · EU Compliance Kit</span></a><a class="chip" href="#shops">
-        <span class="chip__head"><span class="chip__t">Shopify</span><span class="chip__n">6</span></span>
-        <span class="chip__apps">Export für DATEV · BMD‑Export · LUCID Report · EU Compliance Kit · CutSheetPro · Variable W&amp;C (soon)</span></a><a class="chip" href="#advisors">
-        <span class="chip__head"><span class="chip__t">Tax advisors</span><span class="chip__n">2</span></span>
-        <span class="chip__apps">Buchungsstapel · E‑Rechnung</span></a><a class="chip" href="#other">
-        <span class="chip__head"><span class="chip__t">Other</span><span class="chip__n">7</span></span>
-        <span class="chip__apps">WooCommerce plugin · Kündigungsbutton · PDF to Audio · PriceUp (soon) · CarryOver (soon) · PlanTally (soon) · Listing videos</span></a>
-    </nav>
     <p class="note">Each has its own site, support address, privacy policy and terms.</p>
 
     <section class="sec" id="shops">
       <h2 class="sec__h">Apps for Shopify and Wix shops</h2>
       <ul class="apps">
-      <li class="app" id="export-fuer-datev">
+      <li class="app" id="export-fuer-datev" data-filter="Shopify Wix" data-shot="/shots/gallery/datev/1.jpg" data-shot-alt="Export für DATEV compared with the typical manual way, row by row">
         <div class="app__main">
           <img class="app__icon" src="datev.png" alt="" width="48" height="48">
           <div class="app__body">
             <h3><a href="https://datev.justarobot.online" target="_blank" rel="noopener">Export für DATEV</a></h3>
             <div class="tags"><span class="tag">Wix</span><span class="tag">Shopify</span></div>
+            <p class="io"><span class="io__k">In: </span>Shop orders and refunds<svg class="io__ar" viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h21M16 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="io__k">Out: </span><em>DATEV posting batch (EXTF)</em></p>
             <p class="sum">Orders and refunds as a monthly DATEV posting batch (EXTF) for the merchant's German tax advisor. Runs inside the Wix dashboard or the Shopify admin — one click per month, no file to move.</p>
             <div class="actions"><a class="btn" href="https://www.wix.com/app-market/universal-exporters-llc-export-f%C3%BCr-datev" target="_blank" rel="noopener">Add to Wix</a><a class="btn" href="https://apps.shopify.com/datev-export" target="_blank" rel="noopener">Add to Shopify</a><a class="more-link" href="/datev-export/">Overview →</a><a class="more-link" href="https://datev.justarobot.online" target="_blank" rel="noopener">Website →</a></div>
             <details class="more"><summary>Learn more</summary>
@@ -106,14 +97,14 @@
             </details>
           </div>
         </div>
-        <figure class="shot shot--real"><img class="shot__img" src="/shots/matrix-datev-card.png" data-full="/shots/matrix-datev.png" alt="Export für DATEV compared with the typical manual way, row by row" decoding="async"></figure>
       </li>
-      <li class="app" id="bmd-export">
+      <li class="app" id="bmd-export" data-filter="Shopify" data-shot="/shots/gallery/bmd/1.jpg" data-shot-alt="BMD-Export compared with the typical manual way, row by row (German)">
         <div class="app__main">
           <img class="app__icon" src="bmd.png" alt="" width="48" height="48">
           <div class="app__body">
             <h3><a href="https://bmd.justarobot.online" target="_blank" rel="noopener">BMD-Export</a></h3>
             <div class="tags"><span class="tag">Shopify</span><span class="tag">Beta</span></div>
+            <p class="io"><span class="io__k">In: </span>Shopify orders and refunds<svg class="io__ar" viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h21M16 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="io__k">Out: </span><em>BMD NTCS booking file, or DATEV format for RZL</em></p>
             <p class="sum">For Austrian Shopify shops: orders and refunds as a monthly booking file for BMD NTCS (Buchungsimport) or, in the DATEV format, for RZL. Beta: please check the first import in BMD or RZL and tell us.</p>
             <div class="actions"><a class="btn" href="https://apps.shopify.com/bmd-export-2" target="_blank" rel="noopener">Add to Shopify</a><a class="more-link" href="https://bmd.justarobot.online" target="_blank" rel="noopener">Website →</a></div>
             <details class="more"><summary>Learn more</summary>
@@ -122,14 +113,14 @@
             </details>
           </div>
         </div>
-        <figure class="shot shot--real"><img class="shot__img" src="/shots/matrix-bmd-card.png" data-full="/shots/matrix-bmd.png" alt="BMD-Export compared with the typical manual way, row by row (German)" decoding="async"></figure>
       </li>
-      <li class="app" id="oss-meldung">
+      <li class="app" id="oss-meldung" data-filter="Wix" data-shot="/shots/gallery/oss/1.jpg" data-shot-alt="OSS Report compared with the typical manual way, row by row">
         <div class="app__main">
           <img class="app__icon" src="oss.svg" alt="" width="48" height="48">
           <div class="app__body">
             <h3><a href="https://oss.justarobot.online" target="_blank" rel="noopener">OSS-Meldung</a></h3>
             <div class="tags"><span class="tag">Wix</span></div>
+            <p class="io"><span class="io__k">In: </span>Wix orders<svg class="io__ar" viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h21M16 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="io__k">Out: </span><em>One-Stop-Shop (Union scheme) return figures</em></p>
             <p class="sum">For Wix shops based in Germany or Austria: the quarterly One-Stop-Shop (Union scheme) return from your orders. The app does not file the return and is not tax advice.</p>
             <div class="actions"><a class="btn" href="https://www.wix.com/app-market/universal-exporters-llc-oss-report" target="_blank" rel="noopener">Add to Wix</a><a class="more-link" href="https://oss.justarobot.online" target="_blank" rel="noopener">Website →</a></div>
             <details class="more"><summary>Learn more</summary>
@@ -138,14 +129,14 @@
             </details>
           </div>
         </div>
-        <figure class="shot shot--real"><img class="shot__img" src="/shots/matrix-oss-card.png" data-full="/shots/matrix-oss.png" alt="OSS Report compared with the typical manual way, row by row" decoding="async"></figure>
       </li>
-      <li class="app" id="lucid-verpackungsgesetz-report">
+      <li class="app" id="lucid-verpackungsgesetz-report" data-filter="Shopify" data-shot="/shots/gallery/lucid/1.jpg" data-shot-alt="LUCID Report compared with the typical manual way, row by row">
         <div class="app__main">
           <img class="app__icon" src="lucid.png" alt="" width="48" height="48">
           <div class="app__body">
             <h3><a href="https://epr.justarobot.online" target="_blank" rel="noopener">LUCID Verpackungsgesetz Report</a></h3>
             <div class="tags"><span class="tag">Shopify</span></div>
+            <p class="io"><span class="io__k">In: </span>Shipped Shopify orders<svg class="io__ar" viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h21M16 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="io__k">Out: </span><em>Packaging quantities per material for LUCID</em></p>
             <p class="sum">For German and Austrian Shopify shops: packaging quantities per material, calculated from the shipped orders — sales packaging per product, shipping packaging by rules on item count or weight.</p><p class="price">$11.99 every 30 days with the orders from 60 days before you subscribe, 14-day free trial — or $119 a year with all orders from 1 January of last year.</p>
             <div class="actions"><a class="btn" href="https://apps.shopify.com/lucid-verpackungsgesetz-report" target="_blank" rel="noopener">Add to Shopify</a><a class="more-link" href="https://epr.justarobot.online" target="_blank" rel="noopener">Website →</a></div>
             <details class="more"><summary>Learn more</summary>
@@ -154,14 +145,14 @@
             </details>
           </div>
         </div>
-        <figure class="shot shot--real"><img class="shot__img" src="/shots/matrix-lucid-card.png" data-full="/shots/matrix-lucid.png" alt="LUCID Report compared with the typical manual way, row by row" decoding="async"></figure>
       </li>
-      <li class="app" id="eu-compliance-kit">
+      <li class="app" id="eu-compliance-kit" data-filter="Shopify Wix" data-shot="/shots/gallery/eukit/1.jpg" data-shot-alt="EU Compliance Kit compared with the typical manual way, row by row">
         <div class="app__main">
           <img class="app__icon" src="eucompliance.png" alt="" width="48" height="48">
           <div class="app__body">
             <h3><a href="https://eucompliance.justarobot.online" target="_blank" rel="noopener">EU Compliance Kit</a></h3>
             <div class="tags"><span class="tag">Shopify</span><span class="tag">Wix</span></div>
+            <p class="io"><span class="io__k">In: </span>Your products and prices<svg class="io__ar" viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h21M16 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="io__k">Out: </span><em>EU notices on the product page</em></p>
             <p class="sum">EU rules on the product page, 21 on Shopify and 22 on Wix: Omnibus 30-day prior price, the withdrawal button, the EU legal guarantee notice, GPSR safety details…</p>
             <div class="actions"><a class="btn" href="https://apps.shopify.com/eu-compliance-kit-1" target="_blank" rel="noopener">Add to Shopify</a><a class="btn" href="https://www.wix.com/app-market/universal-exporters-llc-eu-compliance-kit" target="_blank" rel="noopener">Add to Wix</a><a class="more-link" href="/eu-compliance-kit/">Overview →</a><a class="more-link" href="https://eucompliance.justarobot.online" target="_blank" rel="noopener">Website →</a><a class="more-link" href="https://eucompliance.justarobot.online/rules" target="_blank" rel="noopener">All 22, numbered: free or Pro</a></div>
             <details class="more"><summary>Learn more</summary>
@@ -170,14 +161,14 @@
             </details>
           </div>
         </div>
-        <figure class="shot shot--real"><img class="shot__img" src="/shots/matrix-eukit-card.png" data-full="/shots/matrix-eukit.png" alt="EU Compliance Kit compared with the typical manual way, row by row" decoding="async"></figure>
       </li>
-      <li class="app" id="cutsheetpro">
+      <li class="app" id="cutsheetpro" data-filter="Shopify" data-shot="/shots/gallery/cutsheet/1.jpg" data-shot-alt="CutSheetPro compared with the typical manual way, row by row">
         <div class="app__main">
           <img class="app__icon" src="cutsheet.png" alt="" width="48" height="48">
           <div class="app__body">
             <h3><a href="https://cutsheet.justarobot.online" target="_blank" rel="noopener">CutSheetPro</a></h3>
             <div class="tags"><span class="tag">Shopify</span></div>
+            <p class="io"><span class="io__k">In: </span>Share orders and deposits<svg class="io__ar" viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h21M16 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="io__k">Out: </span><em>Balances, invoices and a cut sheet</em></p>
             <p class="sum">Sell beef, hog and lamb shares the way the trade works, for farms and butchers on Shopify.</p><p class="price">One animal in flight at a time is free, for as long as you like; several at once is $29 every 30 days or $290 a year, 14-day free trial.</p>
             <div class="actions"><a class="btn" href="https://apps.shopify.com/cutsheetpro" target="_blank" rel="noopener">Add to Shopify</a><a class="more-link" href="https://cutsheet.justarobot.online" target="_blank" rel="noopener">Website →</a></div>
             <details class="more"><summary>Learn more</summary>
@@ -186,14 +177,14 @@
             </details>
           </div>
         </div>
-        <figure class="shot shot--real"><img class="shot__img" src="/shots/matrix-cutsheet-card.png" data-full="/shots/matrix-cutsheet.png" alt="CutSheetPro compared with the typical manual way, row by row" decoding="async"></figure>
       </li>
-      <li class="app" id="variable-w-c">
+      <li class="app" id="variable-w-c" data-filter="Shopify" data-shot="/shots/gallery/weight/1.jpg" data-shot-alt="Variable W&amp;C: orders to weigh">
         <div class="app__main">
           <img class="app__icon" src="weight.png" alt="" width="48" height="48">
           <div class="app__body">
             <h3><a href="https://weight.justarobot.online" target="_blank" rel="noopener">Variable W&amp;C</a></h3>
             <div class="tags"><span class="tag">Shopify</span><span class="tag tag--soon"><b>Coming soon</b></span></div>
+            <p class="io"><span class="io__k">In: </span>Price per pound, estimated weight<svg class="io__ar" viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h21M16 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="io__k">Out: </span><em>Refund or separate invoice for the difference</em></p>
             <p class="sum">Sell meat by the pound on Shopify, for butchers and meat shops. Set a price per pound and an estimated weight for each product; buyers pay the estimate at checkout and Shopify keeps their card on file.</p><p class="price">$20 every 30 days, 14-day free trial. Coming soon to the Shopify App Store.</p>
             <div class="actions"><a class="more-link" href="https://weight.justarobot.online" target="_blank" rel="noopener">Website →</a></div>
             <details class="more"><summary>Learn more</summary>
@@ -202,19 +193,19 @@
             </details>
           </div>
         </div>
-        <figure class="shot shot--real"><img class="shot__img" src="/shots/shot-weight.jpg" alt="Variable W&amp;C: orders to weigh" decoding="async"></figure>
       </li>
       </ul>
     </section>
     <section class="sec" id="advisors">
       <h2 class="sec__h">For tax advisors and bookkeeping</h2>
       <ul class="apps">
-      <li class="app" id="buchungsstapel">
+      <li class="app" id="buchungsstapel" data-filter="advisors" data-shot="/shots/gallery/buchungsstapel/1.jpg" data-shot-alt="Buchungsstapel: overview of clients by month">
         <div class="app__main">
           <img class="app__icon" src="buchungsstapel.png" alt="" width="48" height="48">
           <div class="app__body">
             <h3><a href="https://buchungsstapel.de" target="_blank" rel="noopener">Buchungsstapel</a></h3>
             <div class="tags"><span class="tag">Web app</span></div>
+            <p class="io"><span class="io__k">In: </span>Client&#x27;s order export (CSV)<svg class="io__ar" viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h21M16 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="io__k">Out: </span><em>DATEV posting batch (EXTF) by mail</em></p>
             <p class="sum">For German tax advisors: clients upload their shop's monthly order export (CSV) through a link, the DATEV posting batch (EXTF) arrives by mail with every gap flagged. Nothing stored.</p>
             <div class="actions"><a class="more-link" href="https://buchungsstapel.de" target="_blank" rel="noopener">Website →</a></div>
             <details class="more"><summary>Learn more</summary>
@@ -223,14 +214,14 @@
             </details>
           </div>
         </div>
-        <figure class="shot shot--real"><img class="shot__img" src="/shots/shot-buchungsstapel.jpg" alt="Buchungsstapel: overview of clients by month" decoding="async"></figure>
       </li>
-      <li class="app" id="e-rechnung">
+      <li class="app" id="e-rechnung" data-filter="advisors" data-shot="/shots/gallery/erechnung/1.jpg" data-shot-alt="E-Rechnung add-on open in Google Sheets">
         <div class="app__main">
           <img class="app__icon" src="erechnung.png" alt="" width="48" height="48">
           <div class="app__body">
             <h3><a href="https://erechnung.justarobot.online" target="_blank" rel="noopener">E-Rechnung</a></h3>
             <div class="tags"><span class="tag">Google Sheets™ &amp; Excel</span></div>
+            <p class="io"><span class="io__k">In: </span>Invoices written as rows<svg class="io__ar" viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h21M16 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="io__k">Out: </span><em>ZUGFeRD PDF or XRechnung XML</em></p>
             <p class="sum">XRechnung and ZUGFeRD invoices from a spreadsheet, for the German e-invoicing mandate. Write invoices as rows; the add-on checks them against EN 16931 and XRechnung rules, points at the cell that is wrong…</p><p class="price">30-day free trial.</p>
             <div class="actions"><a class="btn" href="https://workspace.google.com/marketplace/app/erechnung_f%C3%BCr_sheets_%E2%80%93_xrechnung_zugferd/574771840473" target="_blank" rel="noopener">Add to Google Sheets</a><a class="more-link" href="https://erechnung.justarobot.online" target="_blank" rel="noopener">Website →</a><a class="more-link" href="https://erechnung.justarobot.online/xrechnung-oeffnen" target="_blank" rel="noopener">XRechnung viewer</a></div>
             <details class="more"><summary>Learn more</summary>
@@ -239,19 +230,19 @@
             </details>
           </div>
         </div>
-        <figure class="shot shot--real"><img class="shot__img" src="/shots/shot-erechnung.jpg" alt="E-Rechnung add-on open in Google Sheets" decoding="async"></figure>
       </li>
       </ul>
     </section>
     <section class="sec" id="other">
       <h2 class="sec__h">WooCommerce, Stripe, Jobber and the browser</h2>
       <ul class="apps">
-      <li class="app" id="buchungsstapel-order-export">
+      <li class="app" id="buchungsstapel-order-export" data-filter="other" data-shot="/shots/gallery/woo/1.jpg" data-shot-alt="Buchungsstapel Order Export in the WooCommerce admin">
         <div class="app__main">
           <img class="app__icon" src="woocommerce-plugin.png" alt="" width="48" height="48">
           <div class="app__body">
             <h3><a href="https://wordpress.org/plugins/buchungsstapel-order-export-for-woocommerce/" target="_blank" rel="noopener">Buchungsstapel Order Export</a></h3>
             <div class="tags"><span class="tag">for WooCommerce</span></div>
+            <p class="io"><span class="io__k">In: </span>WooCommerce orders<svg class="io__ar" viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h21M16 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="io__k">Out: </span><em>CSV for Buchungsstapel</em></p>
             <p class="sum">WooCommerce has no order export in core. This free plugin adds one: pick a month under WooCommerce → DATEV-Export, download the CSV that Buchungsstapel turns into the posting batch.</p>
             <div class="actions"><a class="btn" href="https://wordpress.org/plugins/buchungsstapel-order-export-for-woocommerce/" target="_blank" rel="noopener">Get from wordpress.org</a><a class="more-link" href="https://wordpress.org/plugins/buchungsstapel-order-export-for-woocommerce/" target="_blank" rel="noopener">Website →</a></div>
             <details class="more"><summary>Learn more</summary>
@@ -260,14 +251,14 @@
             </details>
           </div>
         </div>
-        <figure class="shot shot--real"><img class="shot__img" src="/shots/shot-woo.jpg" alt="Buchungsstapel Order Export in the WooCommerce admin" decoding="async"></figure>
       </li>
-      <li class="app" id="kuendigungsbutton-for-stripe">
+      <li class="app" id="kuendigungsbutton-for-stripe" data-filter="other" data-shot="/shots/gallery/kuendigungsbutton/1.jpg" data-shot-alt="Kündigungsbutton in the Stripe Dashboard: cancellation log">
         <div class="app__main">
           <img class="app__icon" src="kuendigungsbutton.png" alt="" width="48" height="48">
           <div class="app__body">
             <h3><a href="https://marketplace.stripe.com/apps/kuendigungsbutton" target="_blank" rel="noopener">Kündigungsbutton for Stripe</a></h3>
             <div class="tags"><span class="tag">Stripe</span></div>
+            <p class="io"><span class="io__k">In: </span>Stripe subscriptions<svg class="io__ar" viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h21M16 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="io__k">Out: </span><em>Cancellation page, acknowledgement, log</em></p>
             <p class="sum">The cancellation button German law requires for online subscriptions (§ 312k BGB), for businesses that bill subscriptions with Stripe.</p><p class="price">€19 per month or €190 per year, 14-day free trial.</p>
             <div class="actions"><a class="btn" href="https://marketplace.stripe.com/apps/kuendigungsbutton" target="_blank" rel="noopener">Add to Stripe</a><a class="more-link" href="https://kuendigungsbutton.justarobot.online/install" target="_blank" rel="noopener">Website →</a></div>
             <details class="more"><summary>Learn more</summary>
@@ -276,14 +267,14 @@
             </details>
           </div>
         </div>
-        <figure class="shot shot--real"><img class="shot__img" src="/shots/shot-kuendigungsbutton.jpg" alt="Kündigungsbutton in the Stripe Dashboard: cancellation log" decoding="async"></figure>
       </li>
-      <li class="app" id="pdf-to-audio">
+      <li class="app" id="pdf-to-audio" data-filter="other" data-shot="/shots/shot-pdfaudio.jpg" data-shot-alt="PDF to Audio start screen in the browser">
         <div class="app__main">
           <img class="app__icon" src="pdfaudio.png" alt="" width="48" height="48">
           <div class="app__body">
             <h3><a href="https://pdfaudio.justarobot.online" target="_blank" rel="noopener">PDF to Audio</a></h3>
             <div class="tags"><span class="tag">Web app</span></div>
+            <p class="io"><span class="io__k">In: </span>Briefs, opinions, depositions<svg class="io__ar" viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h21M16 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="io__k">Out: </span><em>Audio, read the way a lawyer would</em></p>
             <p class="sum">Listen to briefs, opinions and depositions in your browser, read the way a lawyer would: citations, section signs, legal Latin and footnotes come out right. The voice runs on your own computer, so the document never leaves it.</p><p class="price">Listening is free, with two voices.</p>
             <div class="actions"><a class="btn" href="https://pdfaudio.justarobot.online" target="_blank" rel="noopener">Open in browser</a><a class="more-link" href="https://pdfaudio.justarobot.online" target="_blank" rel="noopener">Website →</a></div>
             <details class="more"><summary>Learn more</summary>
@@ -292,14 +283,14 @@
             </details>
           </div>
         </div>
-        <figure class="shot shot--real"><img class="shot__img" src="/shots/shot-pdfaudio.jpg" alt="PDF to Audio start screen in the browser" decoding="async"></figure>
       </li>
-      <li class="app" id="priceup">
+      <li class="app" id="priceup" data-filter="Jobber" data-shot="/shots/gallery/priceup/1.jpg" data-shot-alt="PriceUp: review of the new prices per client and line before saving (test data)">
         <div class="app__main">
           <img class="app__icon" src="priceup.svg" alt="" width="48" height="48">
           <div class="app__body">
             <h3><a href="https://priceup.justarobot.online" target="_blank" rel="noopener">PriceUp</a></h3>
             <div class="tags"><span class="tag">Jobber</span><span class="tag tag--soon"><b>Coming soon</b></span></div>
+            <p class="io"><span class="io__k">In: </span>Recurring Jobber jobs<svg class="io__ar" viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h21M16 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="io__k">Out: </span><em>New prices on the date you choose</em></p>
             <p class="sum">Raise prices on your recurring Jobber jobs in one go, for lawn care, cleaning, pool and other service businesses.</p><p class="price">Free while we launch. In review for Jobber's App Marketplace.</p>
             <div class="actions"><a class="more-link" href="https://priceup.justarobot.online" target="_blank" rel="noopener">Website →</a></div>
             <details class="more"><summary>Learn more</summary>
@@ -308,14 +299,14 @@
             </details>
           </div>
         </div>
-        <figure class="shot shot--real"><img class="shot__img" src="/shots/shot-priceup.jpg" alt="PriceUp: review of the new prices per client and line before saving (test data)" decoding="async"></figure>
       </li>
-      <li class="app" id="carryover">
+      <li class="app" id="carryover" data-filter="Jobber" data-shot="/shots/gallery/carryover/1.jpg" data-shot-alt="CarryOver: punch list for one job with photos (test data)">
         <div class="app__main">
           <img class="app__icon" src="carryover.svg" alt="" width="48" height="48">
           <div class="app__body">
             <h3><a href="https://carryover.justarobot.online" target="_blank" rel="noopener">CarryOver</a></h3>
             <div class="tags"><span class="tag">Jobber</span><span class="tag tag--soon"><b>Coming soon</b></span></div>
+            <p class="io"><span class="io__k">In: </span>Open items on a Jobber job<svg class="io__ar" viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h21M16 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="io__k">Out: </span><em>A punch list that carries over</em></p>
             <p class="sum">A punch list for every Jobber job that carries over from visit to visit.</p><p class="price">Free while we launch. In review for Jobber's App Marketplace.</p>
             <div class="actions"><a class="more-link" href="https://carryover.justarobot.online" target="_blank" rel="noopener">Website →</a></div>
             <details class="more"><summary>Learn more</summary>
@@ -324,14 +315,14 @@
             </details>
           </div>
         </div>
-        <figure class="shot shot--real"><img class="shot__img" src="/shots/shot-carryover.jpg" alt="CarryOver: punch list for one job with photos (test data)" decoding="async"></figure>
       </li>
-      <li class="app" id="plantally">
+      <li class="app" id="plantally" data-filter="Jobber" data-shot="/shots/gallery/plantally/1.jpg" data-shot-alt="PlanTally: plan members with visits owed, booked and renewing (test data)">
         <div class="app__main">
           <img class="app__icon" src="plantally.svg" alt="" width="48" height="48">
           <div class="app__body">
             <h3><a href="https://plantally.justarobot.online" target="_blank" rel="noopener">PlanTally</a></h3>
             <div class="tags"><span class="tag">Jobber</span><span class="tag tag--soon"><b>Coming soon</b></span></div>
+            <p class="io"><span class="io__k">In: </span>Service plans in Jobber<svg class="io__ar" viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h21M16 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="io__k">Out: </span><em>Who is owed a visit, who renews</em></p>
             <p class="sum">Service plans and maintenance agreements for Jobber, kept in one list: who is still owed a visit, who renews soon and whose plan ran out.</p><p class="price">Free while we launch. In review for Jobber's App Marketplace.</p>
             <div class="actions"><a class="more-link" href="https://plantally.justarobot.online" target="_blank" rel="noopener">Website →</a></div>
             <details class="more"><summary>Learn more</summary>
@@ -340,19 +331,19 @@
             </details>
           </div>
         </div>
-        <figure class="shot shot--real"><img class="shot__img" src="/shots/shot-plantally.jpg" alt="PlanTally: plan members with visits owed, booked and renewing (test data)" decoding="async"></figure>
       </li>
       </ul>
     </section>
     <section class="sec" id="videos">
       <h2 class="sec__h">For app makers</h2>
       <ul class="apps">
-      <li class="app" id="listing-videos">
+      <li class="app" id="listing-videos" data-filter="other" data-shot="/shots/shot-videos.jpg" data-shot-alt="A frame from the sample listing video; opens the videos">
         <div class="app__main">
           <img class="app__icon" src="videos/icon.svg" alt="" width="48" height="48">
           <div class="app__body">
             <h3><a href="/videos/" target="_blank" rel="noopener">Listing videos</a></h3>
             <div class="tags"><span class="tag">Service</span></div>
+            <p class="io"><span class="io__k">In: </span>Your app listing<svg class="io__ar" viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h21M16 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="io__k">Out: </span><em>A 30 to 45 second motion video</em></p>
             <p class="sum">A 30 to 45 second motion video for your Shopify or Wix app listing, made by the people who build the apps above.</p><p class="price">$199 while we run the pilot, then $249.</p>
             <div class="actions"><a class="more-link" href="/videos/" target="_blank" rel="noopener">Website →</a></div>
             <details class="more"><summary>Learn more</summary>
@@ -361,7 +352,6 @@
             </details>
           </div>
         </div>
-        <figure class="shot shot--real"><img class="shot__img" src="/shots/shot-videos.jpg" alt="A frame from the sample listing video; opens the videos" decoding="async"></figure>
       </li>
       </ul>
     </section>
@@ -424,6 +414,7 @@
     <a href="https://www.youtube.com/@universalexportersllc" target="_blank" rel="noopener">YouTube</a>
   </footer>
 </div>
-<script src="/gallery.js" defer></script>
+<script src="/vendor/three.r170.global.min.js" defer></script>
+<script src="/wall.js" defer></script>
 </body>
 </html>
