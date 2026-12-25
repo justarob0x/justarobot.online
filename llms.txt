@@ -15,8 +15,8 @@
 - [Buchungsstapel](https://buchungsstapel.de): Web app for German and Austrian tax advisors: the client's monthly shop order export (CSV) becomes a DATEV posting batch (EXTF), a BMD NTCS import or an RZL file. Reads Shopify, WooCommerce, Wix, Shopware 6, Etsy, Kaufland and eBay exports.
 - [Buchungsstapel Order Export for WooCommerce](https://wordpress.org/plugins/buchungsstapel-order-export-for-woocommerce/): Free WooCommerce plugin that exports a month of orders as the CSV Buchungsstapel turns into a DATEV posting batch.
 - [E-Rechnung](https://erechnung.justarobot.online): XRechnung and ZUGFeRD e-invoices from Google Sheets or Excel, checked against EN 16931, with a DATEV booking batch and a free XRechnung viewer.
-- [Kündigungsbutton for Stripe](https://marketplace.stripe.com/apps/kuendigungsbutton): The cancellation button German law requires for online subscriptions (§ 312k BGB), for businesses that bill subscriptions with Stripe: hosted cancellation page in German, immediate e-mail acknowledgement, cancellation of the matching Stripe subscription at the right date, a queue for everything else, and a log with CSV export.
-- [PDF to Audio](https://pdfaudio.justarobot.online): Web app that reads legal PDF and Word documents aloud in the browser: citations, section signs, legal Latin and footnotes read properly, the document never leaves the computer. Listening is free; Pro is $29.99 once.
+- [Kündigungsbutton for Stripe](https://marketplace.stripe.com/apps/kuendigungsbutton): The withdrawal button (§ 356a BGB) and the cancellation button (§ 312k BGB) German law requires for online contracts and subscriptions, for businesses that bill subscriptions with Stripe: hosted withdrawal and cancellation pages in German, immediate e-mail acknowledgement, cancellation of the matching Stripe subscription at the right date, a queue for everything else, and a log with CSV export.
+- [PDF to Audio](https://pdfaudio.justarobot.online): Web app that reads legal PDF, Word and EPUB documents aloud in the browser: citations, section signs, legal Latin and footnotes read properly, the document never leaves the computer. Listening is free; Pro is $29.99 once.
 - [CutSheetPro](https://cutsheet.justarobot.online): Shopify app for farms and butchers selling beef, hog and lamb shares: deposits at checkout, cut sheets, balances from hanging weight, draft-order invoices.
 
 ## Site
@@ -25,4 +25,5 @@
 - [Home, German](https://justarobot.online/de/)
 - [Listing videos](https://justarobot.online/videos/): promo videos for other app makers
 - [Impressum](https://justarobot.online/impressum)
+- [Privacy](https://justarobot.online/privacy)
 - [Mercatlas](https://mercatlas.com): our reference site on EU e-commerce rules and the apps that cover them
