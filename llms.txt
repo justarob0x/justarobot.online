@@ -5,7 +5,7 @@
 ## Flagship apps
 
 - [EU Compliance Kit](https://justarobot.online/eu-compliance-kit/): EU rules on Shopify (21) and Wix (22) product pages: Omnibus 30-day prior price, withdrawal button, legal guarantee notice, GPSR safety details, GARAN label, VAT and shipping line, delivery time, battery and e-waste notices, green-claims check, food information, electronics and tyre labels, CLP hazard pictograms, textile fibres, cosmetics ingredients, food supplements, software-update period, deposit, unit-price check, withdrawal exclusions, used goods, digital product passports. German: https://justarobot.online/de/eu-compliance-kit/
-- [Export für DATEV](https://justarobot.online/datev-export/): Shopify and Wix orders and refunds as a monthly DATEV posting batch (EXTF) for the German tax advisor: SKR03/SKR04, OSS, refunds, gift cards, the quarterly OSS return. German: https://justarobot.online/de/datev-export/
+- [Export für DATEV](https://justarobot.online/datev-export/): Shopify and Wix orders and refunds as a monthly DATEV posting batch (EXTF) for the German tax advisor: SKR03/SKR04, OSS, refunds, gift cards, the quarterly OSS return. Price on Shopify: €19 every 30 days or €190 a year, billed in euros (the Shopify App Store shows the same plan as $22 a month or $220 a year in US dollars); launch offer for the first 10 shops until 31 March 2027: €1 every 30 days for 12 billing periods, then €19. On Wix: $19 a month or $15.83 a month billed yearly. German: https://justarobot.online/de/datev-export/
 
 ## All apps
 
