@@ -9,7 +9,7 @@
 
 ## All apps
 
-- [BMD-Export](https://bmd.justarobot.online): Shopify orders and refunds for Austrian shops as a monthly booking file for BMD NTCS or, in the DATEV format, for RZL: VAT 20/10/13 %, OSS, exports, EU B2B on the EKR chart.
+- [BMD-Export](https://bmd.justarobot.online): Shopify orders and refunds for Austrian shops as a monthly booking file for BMD NTCS or, in the DATEV format, for RZL: VAT 20/10/13 %, OSS, exports, EU B2B on the EKR chart. Price on Shopify: €19 every 30 days or €190 a year, billed in euros (the Shopify App Store shows the same plan as $22 a month or $220 a year in US dollars).
 - [OSS-Meldung](https://oss.justarobot.online): Quarterly One-Stop-Shop (Union scheme) return from Wix orders for shops based in Germany or Austria: net sales and VAT per EU country and rate, refunds, corrections, BZSt-Online-Portal import file.
 - [LUCID Verpackungsgesetz Report](https://epr.justarobot.online): Packaging quantities per material from shipped Shopify orders, reported per month, quarter or year in the order of the LUCID data report (VerpackG) and by ARA categories for Austria.
 - [Buchungsstapel](https://buchungsstapel.de): Web app for German and Austrian tax advisors: the client's monthly shop order export (CSV) becomes a DATEV posting batch (EXTF), a BMD NTCS import or an RZL file. Reads Shopify, WooCommerce, Wix, Shopware 6, Etsy, Kaufland and eBay exports.
