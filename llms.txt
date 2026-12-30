@@ -21,7 +21,7 @@
 
 ## Data
 
-- [German Shopify shops after 27 September 2026: green claims and the legal guarantee notice](https://justarobot.online/de/statistik/shopify-umweltwerbung/) (German, as of 30 Dec 2026): sample of 619 Shopify shops based in Germany, 4078 pages. 14 % use generic environmental claims such as "nachhaltig" or "umweltfreundlich"; 1 % still make product-related climate-neutral claims based on offsetting (banned since 27 Sep 2026, UWG Annex No. 4c); we found the EU legal guarantee notice on 1 %. Method and limits on the page.
+- [German Shopify shops after 27 September 2026: green claims and the legal guarantee notice](https://justarobot.online/statistics/shopify-green-claims-germany/) (as of 30 Dec 2026; German: https://justarobot.online/de/statistik/shopify-umweltwerbung/): sample of 619 Shopify shops based in Germany, 4078 pages. 14 % use generic environmental claims such as "nachhaltig" or "umweltfreundlich"; 1 % still make product-related climate-neutral claims based on offsetting (banned since 27 Sep 2026, UWG Annex No. 4c); we found the EU legal guarantee notice on 1 %. Method and limits on the page.
 
 ## Site
 
