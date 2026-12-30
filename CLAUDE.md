@@ -15,4 +15,4 @@ done
 
 The query string gets past the Pages cache. If anything is not 200, the deploy is not done: fix it, or report it to Bill.
 Also check that `/sitemap.xml` still lists every page (`curl -s https://justarobot.online/sitemap.xml | grep -c '<loc>'`;
-15 on 30 Dec 2026). Add new pages to `sitemap.xml` and `llms.txt` in the same commit as the page.
+19 on 30 Dec 2026). Add new pages to `sitemap.xml` and `llms.txt` in the same commit as the page.
